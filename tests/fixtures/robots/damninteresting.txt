@@ -1,0 +1,39 @@
+User-agent: *
+Disallow: /wp-content/plugins/
+Disallow: /damn-popular/
+Disallow: /wp-includes/
+Disallow: /wp-admin/
+Disallow: /shared/
+Disallow: /curated-links/click-counter/
+Disallow: /xmlrpc.php
+Crawl-delay: 5
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-Agent: PerplexityBot
+Disallow: /
+
+User-agent: Perplexity-User
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /

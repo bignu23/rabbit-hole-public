@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>In Our Time</title>
+    <item>
+      <title>Archive: Feathered Dinosaurs</title>
+      <pubDate>Mon, 09 Nov 2026 09:45:00 +0000</pubDate>
+      <itunes:duration>2954</itunes:duration>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pfvb88.mp3" length="47264000" type="audio/mpeg" />
+      <guid>urn:bbc:podcast:p0pfv9q9</guid>
+      <link>http://www.bbc.co.uk/programmes/p0pfv9q9</link>
+    </item>
+    <item>
+      <title>Megalosaurus</title>
+      <pubDate>Thu, 05 Nov 2026 09:45:00 +0000</pubDate>
+      <itunes:duration>3364</itunes:duration>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pfgchz.mp3" length="53824000" type="audio/mpeg" />
+      <guid>urn:bbc:podcast:m0032fqb</guid>
+      <link>http://www.bbc.co.uk/programmes/m0032fqb</link>
+    </item>
+    <item>
+      <title>Archive: Citizen Kane</title>
+      <pubDate>Mon, 02 Nov 2026 09:45:00 +0000</pubDate>
+      <itunes:duration>3258</itunes:duration>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pdpv8d.mp3" length="52128000" type="audio/mpeg" />
+      <guid>urn:bbc:podcast:p0pdpszb</guid>
+      <link>http://www.bbc.co.uk/programmes/p0pdpszb</link>
+    </item>
+    <item>
+      <title>Casablanca</title>
+      <pubDate>Thu, 29 Oct 2026 09:45:00 +0000</pubDate>
+      <itunes:duration>3216</itunes:duration>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pd6wc7.mp3" length="51456000" type="audio/mpeg" />
+      <guid>urn:bbc:podcast:m00325cd</guid>
+      <link>http://www.bbc.co.uk/programmes/m00325cd</link>
+    </item>
+  </channel>
+</rss>

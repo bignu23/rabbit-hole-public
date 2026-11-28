@@ -1,0 +1,186 @@
+{
+ "kind": "youtube#videoListResponse",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "id": "wzGPX3M2akE",
+   "snippet": {
+    "publishedAt": "2026-09-01T17:00:36Z",
+    "channelId": "UCCTuFofVWD9uORhQqgn-d7Q",
+    "title": "Fixture video 1 (1937) | Archive Highlights",
+    "description": "A synthetic description standing in for real API text, number 1.\nSubscribe for more: https://example.invalid/",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fixture1/hqdefault.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fixture1/hqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fixture1/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fixture1/hqdefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fixture1/hqdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fixture Channel",
+    "categoryId": "25",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "fr",
+    "defaultAudioLanguage": "fr"
+   },
+   "contentDetails": {
+    "duration": "PT58M21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "id": "_N0m_Cw3GlY",
+   "snippet": {
+    "publishedAt": "2026-02-03T17:45:06Z",
+    "channelId": "UCCTuFofVWD9uORhQqgn-d7Q",
+    "title": "Fixture video 2 (1937) | Archive Highlights",
+    "description": "A synthetic description standing in for real API text, number 2.\nSubscribe for more: https://example.invalid/",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fixture2/hqdefault.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fixture2/hqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fixture2/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fixture2/hqdefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fixture2/hqdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fixture Channel",
+    "categoryId": "24",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "fr",
+    "defaultAudioLanguage": "fr"
+   },
+   "contentDetails": {
+    "duration": "PT12M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "id": "KsTybc2FzbQ",
+   "snippet": {
+    "publishedAt": "2025-10-27T17:07:20Z",
+    "channelId": "UCGp4u0WHLsK8OAxnvwiTyhA",
+    "title": "Fixture video 3 (1937) | Archive Highlights",
+    "description": "A synthetic description standing in for real API text, number 3.\nSubscribe for more: https://example.invalid/",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fixture3/hqdefault.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fixture3/hqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fixture3/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fixture3/hqdefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fixture3/hqdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fixture Channel",
+    "categoryId": "28",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-GB",
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT34S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ }
+}

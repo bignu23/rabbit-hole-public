@@ -1,0 +1,1848 @@
+{
+  "recordedAt": "2026-11-10T18:57:12.355Z",
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrsearch=incategory%3A%22Featured_pictures_on_Wikimedia_Commons%22&gsrsort=random&gsrlimit=20&prop=imageinfo%7Ccategories&clshow=%21hidden&cllimit=max&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiurlwidth=800&iiextmetadatalanguage=en&iiextmetadatafilter=ObjectName%7CImageDescription%7CDateTimeOriginal%7CArtist%7CCredit%7CLicenseShortName%7CLicenseUrl%7CAttributionRequired%7CUsageTerms",
+  "pool": "Featured pictures on Wikimedia Commons",
+  "seed": "-",
+  "body": {
+    "batchcomplete": true,
+    "continue": {
+      "gsroffset": 20,
+      "continue": "gsroffset||"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 2440711,
+          "ns": 6,
+          "title": "File:Lone House.jpg",
+          "index": 9,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 707890,
+              "width": 2048,
+              "height": 1263,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lone_House.jpg/960px-Lone_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 493,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lone_House.jpg/1920px-Lone_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lone_House.jpg/960px-Lone_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 493,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lone_House.jpg/1920px-Lone_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lone_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lone_House.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=2440711",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Lone House",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "A lone house. An image made using <a href=\"//commons.wikimedia.org/wiki/Blender_3D\" class=\"mw-redirect\" title=\"Blender 3D\">Blender 3D</a>.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2007-07-01",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span> <div style=\"display:table;width:;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:var(--color-base,#000);background:var(--background-color-neutral-subtle,#F8F9FA);border:1px solid #BAB;border-collapse:separate;border-spacing:0px;;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Blender_logo_no_text.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/40px-Blender_logo_no_text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"27\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/60px-Blender_logo_no_text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"419\"></a></span> This  image was created with <a href=\"https://en.wikipedia.org/wiki/en:Blender_(software)\" class=\"extiw\" title=\"w:en:Blender (software)\"><span title=\"3D computer graphics software (free and open-source)\">Blender</span></a>.</div>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Michael Otto (user <a href=\"//commons.wikimedia.org/w/index.php?title=User:Mayqel&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mayqel (page does not exist)\">Mayqel</a>)",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Computer-generated landscapes"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings of houses"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings of sunsets"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Pictures of the Year/2010 (finalist)"
+            }
+          ]
+        },
+        {
+          "pageid": 8830204,
+          "ns": 6,
+          "title": "File:Thomas Bresson - Fort de Roppe (abri-caverne) (by).jpg",
+          "index": 8,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 41049179,
+              "width": 9967,
+              "height": 4851,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg/960px-Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 389,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg/1920px-Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg/960px-Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 389,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg/1920px-Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Thomas_Bresson_-_Fort_de_Roppe_%28abri-caverne%29_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Thomas_Bresson_-_Fort_de_Roppe_(abri-caverne)_(by).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=8830204",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Thomas Bresson - Fort de Roppe (abri-caverne) (by)",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Abri-caverne, near the Roppe fortifications.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2009-12-24 13:36",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/36519414@N00/4212941566/\">Fort de Roppe (abri-caverne)</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"//commons.wikimedia.org/wiki/User:ComputerHotline\" title=\"User:ComputerHotline\">Thomas Bresson</a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 2.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 2.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/2.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Abri-caverne du fort de Roppe"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Panoramics of buildings in France"
+            }
+          ]
+        },
+        {
+          "pageid": 24629882,
+          "ns": 6,
+          "title": "File:Loxodonta africana (Serengeti, 2009).jpg",
+          "index": 6,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 4228069,
+              "width": 3000,
+              "height": 2000,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Loxodonta_africana_%28Serengeti%2C_2009%29.jpg/960px-Loxodonta_africana_%28Serengeti%2C_2009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Loxodonta_africana_%28Serengeti%2C_2009%29.jpg/1920px-Loxodonta_africana_%28Serengeti%2C_2009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Loxodonta_africana_%28Serengeti%2C_2009%29.jpg/960px-Loxodonta_africana_%28Serengeti%2C_2009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Loxodonta_africana_%28Serengeti%2C_2009%29.jpg/1920px-Loxodonta_africana_%28Serengeti%2C_2009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Loxodonta_africana_%28Serengeti%2C_2009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Loxodonta_africana_(Serengeti,_2009).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=24629882",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Loxodonta africana (Serengeti, 2009)",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Elephant mock charge. Discharge from the temporal gland indicates musth. Raised tail and head, ears open and curled up trunk are traits of a full on charge.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2009-09-07 00:21:33",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Yathin_sk\" title=\"User:Yathin sk\">Yathin S Krishnappa</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Loxodonta africana of Serengeti National Park"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Musth"
+            }
+          ]
+        },
+        {
+          "pageid": 26955009,
+          "ns": 6,
+          "title": "File:Széchenyi Chain Bridge in Budapest at night.jpg",
+          "index": 17,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 5283560,
+              "width": 3580,
+              "height": 2000,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg/960px-Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 447,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg/1920px-Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg/960px-Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 447,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg/1920px-Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=26955009",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Széchenyi Chain Bridge in Budapest at night",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Night view of The Széchenyi Chain Bridge from Buda Castle in Budapest, Hungary",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 20 June 2013, 22:47:56",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wilfredor\" class=\"mw-redirect\" title=\"User:Wilfredor\">Wilfredor</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Zero, Public Domain Dedication",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Hungarian Parliament Building at night"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Hungarian Parliament Building from across the Danube"
+            },
+            {
+              "ns": 14,
+              "title": "Category:June 2013 in Budapest"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Long exposure photographs of Budapest"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Long exposure photography in architecture"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Long exposures (rivers)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Széchenyi lánchíd at night"
+            }
+          ]
+        },
+        {
+          "pageid": 30452276,
+          "ns": 6,
+          "title": "File:Bellagio Las Vegas December 2013 panorama.jpg",
+          "index": 4,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 6279854,
+              "width": 8000,
+              "height": 3200,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bellagio_Las_Vegas_December_2013_panorama.jpg/960px-Bellagio_Las_Vegas_December_2013_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 320,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bellagio_Las_Vegas_December_2013_panorama.jpg/1920px-Bellagio_Las_Vegas_December_2013_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bellagio_Las_Vegas_December_2013_panorama.jpg/960px-Bellagio_Las_Vegas_December_2013_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 320,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bellagio_Las_Vegas_December_2013_panorama.jpg/1920px-Bellagio_Las_Vegas_December_2013_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bellagio_Las_Vegas_December_2013_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bellagio_Las_Vegas_December_2013_panorama.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=30452276",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bellagio Las Vegas December 2013 panorama",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Four-segment panorama of the <a href=\"https://en.wikipedia.org/wiki/Cosmopolitan_of_Las_Vegas\" class=\"extiw\" title=\"w:Cosmopolitan of Las Vegas\">Cosmopolitan</a>, <a href=\"https://en.wikipedia.org/wiki/Bellagio_(casino)\" class=\"extiw\" title=\"w:Bellagio (casino)\">Bellagio</a>, and <a href=\"https://en.wikipedia.org/wiki/Caesars_Palace\" class=\"extiw\" title=\"w:Caesars Palace\">Caesars Palace</a> (left to right) from the <a href=\"https://en.wikipedia.org/wiki/Las_Vegas_Strip\" class=\"extiw\" title=\"w:Las Vegas Strip\">Las Vegas Strip</a>, across from the Bellagio fountains.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2013-12-25",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:King_of_Hearts\" title=\"User:King of Hearts\">King of Hearts</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Augustus Tower (Caesars Palace)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:December 2013 in Las Vegas"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Exterior of Caesars Palace (Las Vegas)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Exterior of the Bellagio Hotel & Casino"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Exterior of the Cosmopolitan of Las Vegas"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Long exposure photographs of Nevada"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Octavius Tower"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Panoramics of Las Vegas"
+            }
+          ]
+        },
+        {
+          "pageid": 34355144,
+          "ns": 6,
+          "title": "File:Bebenhausen Juni 2014.jpg",
+          "index": 1,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 5587870,
+              "width": 3300,
+              "height": 1820,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bebenhausen_Juni_2014.jpg/960px-Bebenhausen_Juni_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 441,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bebenhausen_Juni_2014.jpg/1920px-Bebenhausen_Juni_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bebenhausen_Juni_2014.jpg/960px-Bebenhausen_Juni_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 441,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bebenhausen_Juni_2014.jpg/1920px-Bebenhausen_Juni_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bebenhausen_Juni_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bebenhausen_Juni_2014.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=34355144",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bebenhausen Juni 2014",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "<a href=\"https://en.wikipedia.org/wiki/Bebenhausen\" class=\"extiw\" title=\"en:Bebenhausen\">Bebenhausen</a>, the least populous district of <a href=\"https://en.wikipedia.org/wiki/T%C3%BCbingen\" class=\"extiw\" title=\"en:Tübingen\">Tübingen</a>, Baden-Württemberg.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2014-06-16",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Felix_Koenig\" title=\"User:Felix Koenig\">Felix König</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:2014 in Tübingen"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Bebenhausen"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Gewann Am Jordan (Bebenhausen)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Gewann Gaishalde (Bebenhausen)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Gewann Weiheräcker (Bebenhausen)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Gewann Ziegelhütte (Bebenhausen)"
+            }
+          ]
+        },
+        {
+          "pageid": 34925689,
+          "ns": 6,
+          "title": "File:Emscherkunst Tanzender Strommast Zauberlehrling 04 Crop.jpg",
+          "index": 2,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 3443839,
+              "width": 3836,
+              "height": 2557,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg/960px-Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg/1920px-Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg/960px-Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg/1920px-Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Emscherkunst_Tanzender_Strommast_Zauberlehrling_04_Crop.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=34925689",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Emscherkunst Tanzender Strommast Zauberlehrling 04 Crop",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Iron sculpture <i>Zauberlehrling</i> (sorcerer's apprentice) looking like a deformed and dancing power pole, photographed at sunset. Created for <i>EMSCHERKUNST</i>, an art exhibition in the public space.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2014-08-23",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tuxyso\" title=\"User:Tuxyso\">Tuxyso</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Zauberlehrling (Oberhausen)"
+            }
+          ]
+        },
+        {
+          "pageid": 43236892,
+          "ns": 6,
+          "title": "File:Cementera, Yura, Perú, 2015-08-01, DD 129-131 HDR.JPG",
+          "index": 5,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 7818689,
+              "width": 6899,
+              "height": 3902,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG/960px-Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 452,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG/1920px-Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG/960px-Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 452,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG/1920px-Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cementera%2C_Yura%2C_Per%C3%BA%2C_2015-08-01%2C_DD_129-131_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cementera,_Yura,_Per%C3%BA,_2015-08-01,_DD_129-131_HDR.JPG",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=43236892",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Cementera, Yura, Perú, 2015-08-01, DD 129-131 HDR",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Night view of the <a href=\"https://en.wikipedia.org/wiki/Cement\" class=\"extiw\" title=\"en:Cement\">Cement</a> plant in the <a href=\"https://en.wikipedia.org/wiki/Yura_District\" class=\"extiw\" title=\"en:Yura District\">Yura District</a>, Peru.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2015-09-14 00:38:40",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:2015 photographs of Peru"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Buildings in Arequipa"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Cement works"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Cemento Yura"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Industry in Peru"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Yura (Arequipa)"
+            }
+          ]
+        },
+        {
+          "pageid": 48062988,
+          "ns": 6,
+          "title": "File:16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT 6385.jpg",
+          "index": 3,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 7846411,
+              "width": 4288,
+              "height": 2848,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg/960px-16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 531,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg/1920px-16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg/960px-16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 531,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg/1920px-16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=48062988",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT 6385",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Dome of the Rock on the Temple Mount Jerusalem",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2016-04-04 07:54:44",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q15080600\" class=\"extiw\" title=\"d:Q15080600\"><span title=\"German civil engineer and photographer\">Ralf Roletschek</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "GFDL 1.2",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "GNU Free Documentation License 1.2",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Dome of the Chain and Dome of the Rock"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Quality images of Palestine by User:Ralf Roletschek"
+            }
+          ]
+        },
+        {
+          "pageid": 51337926,
+          "ns": 6,
+          "title": "File:Lies Noor (c. 1956), Djakartawood (no name).jpg",
+          "index": 14,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 2223217,
+              "width": 2552,
+              "height": 4063,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg/960px-Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1274,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg/1920px-Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg/960px-Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1274,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg/1920px-Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lies_Noor_%28c._1956%29%2C_Djakartawood_%28no_name%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lies_Noor_(c._1956),_Djakartawood_(no_name).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=51337926",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Lies Noor (c. 1956), Djakartawood (no name)",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Indonesian actress Lies Noor (c. 1956) in a photograph from Djakartawood. The original is postcard sized. Restored from <a href=\"//commons.wikimedia.org/wiki/File:Lies_Noor_(c._1956),_Djakartawood_-_before_restoration.jpg\" title=\"File:Lies Noor (c. 1956), Djakartawood - before restoration.jpg\">File:Lies Noor (c. 1956), Djakartawood - before restoration.jpg</a> by <a href=\"//commons.wikimedia.org/wiki/User:Crisco_1492\" title=\"User:Crisco 1492\">Crisco 1492</a>; name (apparently inked in on negative) removed for article viewing.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "circa 1956<div style=\"display: none;\">date QS:P,+1956-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "Promotional photograph in own collection.",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Credited to Djakartawood Studio, Semarang",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1956 black and white photographs"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Black and white photographs of women"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Lies Noor"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Women wearing sleeveless dresses"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Women with earrings"
+            }
+          ]
+        },
+        {
+          "pageid": 70921191,
+          "ns": 6,
+          "title": "File:Carved tree with reliefs of dinosaur and other animals.jpg",
+          "index": 11,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 15914678,
+              "width": 5995,
+              "height": 3997,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg/960px-Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg/1920px-Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg/960px-Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg/1920px-Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carved_tree_with_reliefs_of_dinosaur_and_other_animals.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=70921191",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Carved tree with reliefs of dinosaur and other animals",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Carved tree with reliefs of dinosaur, bird, bear, rabbit and turtle, as seen in the garden of the Buddhist temple of <a href=\"https://en.wikipedia.org/wiki/Haw_Phra_Kaew\" class=\"extiw\" title=\"en:Haw Phra Kaew\">Haw Phra Kaew</a> in Vientiane, Laos",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2018-06-04 10:00:41",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:2018 in Vientiane"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Carved trees"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Dinosaurs in art"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Haw Phra Kaew"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Reliefs of animals in Laos"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Reliefs of bears"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Reliefs of birds"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Reliefs of dinosaurs"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Reliefs of hares"
+            }
+          ]
+        },
+        {
+          "pageid": 83603198,
+          "ns": 6,
+          "title": "File:Kepler-186f 39x27 CMYK-1.png",
+          "index": 19,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 16697681,
+              "width": 8102,
+              "height": 11695,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kepler-186f_39x27_CMYK-1.png/960px-Kepler-186f_39x27_CMYK-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1155,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kepler-186f_39x27_CMYK-1.png/1920px-Kepler-186f_39x27_CMYK-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kepler-186f_39x27_CMYK-1.png/960px-Kepler-186f_39x27_CMYK-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1155,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kepler-186f_39x27_CMYK-1.png/1920px-Kepler-186f_39x27_CMYK-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kepler-186f_39x27_CMYK-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kepler-186f_39x27_CMYK-1.png",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83603198",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Kepler-186f 39x27 CMYK-1",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "\"Kepler-186f - Where the Grass is Always Redder on the Other Side\"\nPoster from the NASA Exoplanets Exploration Program's Exoplanet Travel Bureau",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2018",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://exoplanets.nasa.gov/multimedia/exoplanet-travel-bureau/?page=0&amp;per_page=25&amp;order=pub_date+desc%2C+id+desc&amp;search=&amp;category=122%3A174\">https://exoplanets.nasa.gov/multimedia/exoplanet-travel-bureau/?page=0&amp;per_page=25&amp;order=pub_date+desc%2C+id+desc&amp;search=&amp;category=122%3A174</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "NASA/JPL-CalTech",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/png"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Exoplanet Travel Bureau"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Kepler-186 f"
+            }
+          ]
+        },
+        {
+          "pageid": 92827575,
+          "ns": 6,
+          "title": "File:Türlersee panosphere 20200730.jpg",
+          "index": 18,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 76026981,
+              "width": 12680,
+              "height": 6340,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T%C3%BCrlersee_panosphere_20200730.jpg/960px-T%C3%BCrlersee_panosphere_20200730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 400,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T%C3%BCrlersee_panosphere_20200730.jpg/1920px-T%C3%BCrlersee_panosphere_20200730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T%C3%BCrlersee_panosphere_20200730.jpg/960px-T%C3%BCrlersee_panosphere_20200730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 400,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T%C3%BCrlersee_panosphere_20200730.jpg/1920px-T%C3%BCrlersee_panosphere_20200730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/T%C3%BCrlersee_panosphere_20200730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:T%C3%BCrlersee_panosphere_20200730.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=92827575",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Türlersee panosphere 20200730",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Spherical panoramic of Türlersee in the morning, from a bridge over the water.  The final image has been fused from two exposure layers, with 16 images each (so from a total of 32 frames).",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2020-07-30 09:37:42",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Domob\" title=\"User:Domob\">Daniel Kraft</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:360° panoramas"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Blue sky in Switzerland"
+            },
+            {
+              "ns": 14,
+              "title": "Category:July 2020 in the canton of Zürich"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Spherical panoramics in Switzerland"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Türlersee"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Wooden footbridges in the canton of Zürich"
+            }
+          ]
+        },
+        {
+          "pageid": 123242221,
+          "ns": 6,
+          "title": "File:Western Bowerbird 0A2A0436.jpg",
+          "index": 15,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 18692865,
+              "width": 5681,
+              "height": 3787,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_Bowerbird_0A2A0436.jpg/960px-Western_Bowerbird_0A2A0436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_Bowerbird_0A2A0436.jpg/1920px-Western_Bowerbird_0A2A0436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_Bowerbird_0A2A0436.jpg/960px-Western_Bowerbird_0A2A0436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_Bowerbird_0A2A0436.jpg/1920px-Western_Bowerbird_0A2A0436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Western_Bowerbird_0A2A0436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Western_Bowerbird_0A2A0436.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=123242221",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Western Bowerbird 0A2A0436",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Western bowerbird (<i>Chlamydera guttata</i>). Alice Springs, Northern Territory, Australia. The species has a disjunct distribution, occurring in Central Australia and the Pilbara region of Western Australia",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2022-09-01 14:56:31",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:JJ_Harrison\" title=\"User:JJ Harrison\">JJ Harrison</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Birds of Alice Springs, Northern Territory"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Central Ranges Xeric Scrub Ecoregion"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Chlamydera guttata"
+            }
+          ]
+        },
+        {
+          "pageid": 133424073,
+          "ns": 6,
+          "title": "File:Prokofieff (i.e. Prokofiev) LCCN2014708419 Crop 2.jpg",
+          "index": 13,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 3273563,
+              "width": 2557,
+              "height": 3580,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg/960px-Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1120,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg/1920px-Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg/960px-Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1120,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg/1920px-Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Prokofieff_%28i.e._Prokofiev%29_LCCN2014708419_Crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Prokofieff_(i.e._Prokofiev)_LCCN2014708419_Crop_2.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=133424073",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Prokofieff (i.e. Prokofiev) LCCN2014708419 Crop 2",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "<i>Title:</i> Prokofieff [i.e. Prokofiev]\n<i>Abstract/medium:</i> 1 negative : glass ; 5 x 7 in. or smaller.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "circa 1918<div style=\"display: none;\">date QS:P,+1918-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<p>Library of Congress\n</p>\n<ul><li><i>Catalog:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://lccn.loc.gov/2014708419\">https://lccn.loc.gov/2014708419</a></li>\n<li><i>Image download:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://cdn.loc.gov/service/pnp/ggbain/28200/28259v.jpg\">https://cdn.loc.gov/service/pnp/ggbain/28200/28259v.jpg</a></li>\n<li><i>Original url:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/2014708419/\">https://www.loc.gov/pictures/item/2014708419/</a></li></ul>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Bain News Service, publisher.  Restored by <a href=\"//commons.wikimedia.org/wiki/User:MyCatIsAChonk\" title=\"User:MyCatIsAChonk\">User:MyCatIsAChonk</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1918 in New York City"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1918 portrait photographs of men"
+            },
+            {
+              "ns": 14,
+              "title": "Category:20th-century black and white portrait photographs of standing men at full length"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Fireplaces in New York City"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Leaning (right)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Men wearing suits in the United States"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Men wearing three-piece suits"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Portrait photographs of men of Russia"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Sergei Prokofiev"
+            }
+          ]
+        },
+        {
+          "pageid": 138052920,
+          "ns": 6,
+          "title": "File:Short-horned grasshoppers (Rhytidochrota risaraldae) mating.jpg",
+          "index": 10,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 12198006,
+              "width": 4266,
+              "height": 2844,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg/960px-Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg/1920px-Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg/960px-Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg/1920px-Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Short-horned_grasshoppers_%28Rhytidochrota_risaraldae%29_mating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Short-horned_grasshoppers_(Rhytidochrota_risaraldae)_mating.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=138052920",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Short-horned grasshoppers (Rhytidochrota risaraldae) mating",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Short-horned grasshopper (<i>Rhytidochrota risaraldae</i>) mating, Chocó, Colombia",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2023-08-08 11:22:46",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, from <a rel=\"nofollow\" class=\"external text\" href=\"https://www.sharpphotography.co.uk/\">Sharp Photography, sharpphotography.co.uk</a>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q54800218\" class=\"extiw\" title=\"d:Q54800218\"><span title=\"Scottish wildlife photographer\">Charles J. Sharp</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Focus stacked image"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Orthoptera of Colombia"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Rhytidochrota risaraldae"
+            }
+          ]
+        },
+        {
+          "pageid": 152618071,
+          "ns": 6,
+          "title": "File:Braunlage - Wurmberg 01.jpg",
+          "index": 12,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 17202033,
+              "width": 5848,
+              "height": 4000,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Braunlage_-_Wurmberg_01.jpg/960px-Braunlage_-_Wurmberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 547,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Braunlage_-_Wurmberg_01.jpg/1920px-Braunlage_-_Wurmberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Braunlage_-_Wurmberg_01.jpg/960px-Braunlage_-_Wurmberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 547,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Braunlage_-_Wurmberg_01.jpg/1920px-Braunlage_-_Wurmberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Braunlage_-_Wurmberg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Braunlage_-_Wurmberg_01.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=152618071",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Braunlage - Wurmberg 01",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Dead <a href=\"https://en.wikipedia.org/wiki/Picea_abies\" class=\"extiw\" title=\"en:Picea abies\">spruce forest</a> (<i>Picea abies</i>) on the <a href=\"https://en.wikipedia.org/wiki/Wurmberg_(Harz)\" class=\"extiw\" title=\"en:Wurmberg (Harz)\">Wurmberg</a> north of <a href=\"https://en.wikipedia.org/wiki/Braunlage\" class=\"extiw\" title=\"en:Braunlage\">Braunlage</a>, <a href=\"https://en.wikipedia.org/wiki/Harz\" class=\"extiw\" title=\"en:Harz\">Harz</a>, <a href=\"https://en.wikipedia.org/wiki/Lower_Saxony\" class=\"extiw\" title=\"en:Lower Saxony\">Lower Saxony</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\" class=\"extiw\" title=\"en:Germany\">Germany</a>.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2024-07-03",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Llez\" title=\"User:Llez\">Llez</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Brown textures"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Forest dieback in Harz"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Forest dieback in Lower Saxony"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Ghost forests"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Nature of Braunlage"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Wood textures"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Wurmberg (Harz)"
+            }
+          ]
+        },
+        {
+          "pageid": 167741352,
+          "ns": 6,
+          "title": "File:Great cormorant landing.jpg",
+          "index": 20,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 6451221,
+              "width": 3681,
+              "height": 2300,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_cormorant_landing.jpg/960px-Great_cormorant_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 500,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_cormorant_landing.jpg/1920px-Great_cormorant_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_cormorant_landing.jpg/960px-Great_cormorant_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 500,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_cormorant_landing.jpg/1920px-Great_cormorant_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Great_cormorant_landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Great_cormorant_landing.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=167741352",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Great cormorant landing",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Great cormorant (<i>Phalacrocorax carbo</i>) landing in Taudaha lake, Nepal.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2024-11-27 09:17:38",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Prasan_Shrestha\" title=\"User:Prasan Shrestha\">Prasan Shrestha</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Birds at Taudaha Lake"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Birds in water"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Birds landing"
+            },
+            {
+              "ns": 14,
+              "title": "Category:November 2024 in Nepal"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Phalacrocorax carbo in Nepal"
+            }
+          ]
+        },
+        {
+          "pageid": 168858454,
+          "ns": 6,
+          "title": "File:Head Polistinae.jpg",
+          "index": 16,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 19571861,
+              "width": 5304,
+              "height": 4905,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Head_Polistinae.jpg/960px-Head_Polistinae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 740,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Head_Polistinae.jpg/1920px-Head_Polistinae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Head_Polistinae.jpg/960px-Head_Polistinae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 740,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Head_Polistinae.jpg/1920px-Head_Polistinae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Head_Polistinae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Head_Polistinae.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168858454",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Head Polistinae",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Cabeza de Polistinae",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 29 June 2025, 10:47:03",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Fedaro\" title=\"User:Fedaro\">Fedaro</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Unidentified Polistinae"
+            }
+          ]
+        },
+        {
+          "pageid": 174767783,
+          "ns": 6,
+          "title": "File:Cesena - Biblioteca Malatestiana - 2025-09-09 22-03-05 001.jpg",
+          "index": 7,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 16070851,
+              "width": 6000,
+              "height": 4000,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg/960px-Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 533,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg/1920px-Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg/960px-Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 533,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg/1920px-Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cesena_-_Biblioteca_Malatestiana_-_2025-09-09_22-03-05_001.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=174767783",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Cesena - Biblioteca Malatestiana - 2025-09-09 22-03-05 001",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "The Malatestiana Library is the only intact 15th-century humanist library in the world, recognized by UNESCO. The library contains 343 manuscript codices, most on parchment, and several codices in Greek and Hebrew, as well as volumes in Italian. Its architecture and furnishings are faithful to the original 15th-century layout, recreating the atmosphere of the time when it was founded by Malatesta Novello. The books are secured to shelves with chains, one or two, to prevent them from being removed. Most of these chains date to the 15th century.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2025-03-02",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Terragio67\" title=\"User:Terragio67\">Terragio67</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Biblioteca Malatestiana - Aula del Nuti"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Valued images of Cesena"
+            }
+          ]
+        }
+      ]
+    },
+    "limits": {
+      "categories": 500
+    }
+  }
+}

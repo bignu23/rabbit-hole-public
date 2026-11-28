@@ -1,0 +1,40 @@
+{
+ "kind": "youtube#playlistItemListResponse",
+ "nextPageToken": "fixturePageTwo",
+ "items": [
+  {
+   "kind": "youtube#playlistItem",
+   "contentDetails": {
+    "videoId": "fixtureVid01"
+   }
+  },
+  {
+   "kind": "youtube#playlistItem",
+   "contentDetails": {
+    "videoId": "fixtureVid02"
+   }
+  },
+  {
+   "kind": "youtube#playlistItem",
+   "contentDetails": {
+    "videoId": "fixtureVid03"
+   }
+  },
+  {
+   "kind": "youtube#playlistItem",
+   "contentDetails": {
+    "videoId": "fixtureVid04"
+   }
+  },
+  {
+   "kind": "youtube#playlistItem",
+   "contentDetails": {
+    "videoId": "fixtureVid05"
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 840,
+  "resultsPerPage": 5
+ }
+}

@@ -1,0 +1,1672 @@
+{
+  "recordedAt": "2026-11-10T18:57:04.063Z",
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrsearch=incategory%3A%22Valued_images_sorted_by_promotion_date%22+lithograph&gsrsort=random&gsrlimit=20&prop=imageinfo%7Ccategories&clshow=%21hidden&cllimit=max&iiprop=url%7Csize%7Cmime%7Cextmetadata&iiurlwidth=800&iiextmetadatalanguage=en&iiextmetadatafilter=ObjectName%7CImageDescription%7CDateTimeOriginal%7CArtist%7CCredit%7CLicenseShortName%7CLicenseUrl%7CAttributionRequired%7CUsageTerms",
+  "pool": "Valued images sorted by promotion date",
+  "seed": "lithograph",
+  "body": {
+    "batchcomplete": true,
+    "continue": {
+      "gsroffset": 20,
+      "continue": "gsroffset||"
+    },
+    "query": {
+      "pages": [
+        {
+          "pageid": 22009459,
+          "ns": 6,
+          "title": "File:Camille Pissarro - Boulevard Montmartre, Spring - Google Art Project.jpg",
+          "index": 17,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 4107932,
+              "width": 3381,
+              "height": 2697,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/960px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 638,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1920px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/960px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 638,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1920px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_Spring_-_Google_Art_Project.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=22009459",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Boulevard Montmartre, Spring</i></div></div><div style=\"display: none;\">title QS:P1476,en:\"Boulevard Montmartre, Spring\"</div><div style=\"display: none;\">label QS:Len,\"Boulevard Montmartre, Spring\"</div></div>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Camille_Pissarro\" class=\"extiw\" title=\"w:en:Camille Pissarro\"><span title=\"Danish-French painter (1830-1903)\">Camille Pissarro</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "1897<div style=\"display: none;\">date QS:P571,+1897-00-00T00:00:00Z/9</div>",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"//www.google.com/culturalinstitute/asset-viewer/GQFQaBkcnONwiQ\">GQFQaBkcnONwiQ at Google Cultural Institute</a> maximum zoom level",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1897 in Paris"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1897 paintings by Camille Pissarro"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Boulevard Montmartre Serie by Pissarro"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Collection of Max Silberberg"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Google Art Project works in private collection (formerly in the Israel Museum, Jerusalem)"
+            }
+          ]
+        },
+        {
+          "pageid": 68662626,
+          "ns": 6,
+          "title": "File:Schokland. UNESCO-Werelderfgoed actm 45.jpg",
+          "index": 6,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 5377075,
+              "width": 3074,
+              "height": 2997,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schokland._UNESCO-Werelderfgoed_actm_45.jpg/960px-Schokland._UNESCO-Werelderfgoed_actm_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 780,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schokland._UNESCO-Werelderfgoed_actm_45.jpg/1920px-Schokland._UNESCO-Werelderfgoed_actm_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schokland._UNESCO-Werelderfgoed_actm_45.jpg/960px-Schokland._UNESCO-Werelderfgoed_actm_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 780,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Schokland._UNESCO-Werelderfgoed_actm_45.jpg/1920px-Schokland._UNESCO-Werelderfgoed_actm_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Schokland._UNESCO-Werelderfgoed_actm_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Schokland._UNESCO-Werelderfgoed_actm_45.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=68662626",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Schokland. UNESCO-Werelderfgoed actm 45",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Schokland. UNESCO World Heritage. Museum Schokland. . \"No way back\" from Kiny Copinga from 2004. Imagination of the eviction of Schokland in 1859.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2018-04-17 14:03:08",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Agnes_Monkelbaan\" title=\"User:Agnes Monkelbaan\">Agnes Monkelbaan</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:2018 in Noordoostpolder"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Geen weg terug (Schokland)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Schokland Museum"
+            }
+          ]
+        },
+        {
+          "pageid": 71556871,
+          "ns": 6,
+          "title": "File:Vrijhof in Ferwerd. (actm) 03.jpg",
+          "index": 18,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 11357913,
+              "width": 2793,
+              "height": 4780,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vrijhof_in_Ferwerd._%28actm%29_03.jpg/960px-Vrijhof_in_Ferwerd._%28actm%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1369,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vrijhof_in_Ferwerd._%28actm%29_03.jpg/1920px-Vrijhof_in_Ferwerd._%28actm%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vrijhof_in_Ferwerd._%28actm%29_03.jpg/960px-Vrijhof_in_Ferwerd._%28actm%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1369,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vrijhof_in_Ferwerd._%28actm%29_03.jpg/1920px-Vrijhof_in_Ferwerd._%28actm%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Vrijhof_in_Ferwerd._%28actm%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vrijhof_in_Ferwerd._(actm)_03.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71556871",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Vrijhof in Ferwerd. (actm) 03",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Vrijhof in Ferwerd. War memorial 'As it is nedich'. Made by Jan van Luijn.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2018-07-03 16:35:54",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Agnes_Monkelbaan\" title=\"User:Agnes Monkelbaan\">Agnes Monkelbaan</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:As't nedich is"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Plaques in Noardeast-Fryslân"
+            }
+          ]
+        },
+        {
+          "pageid": 72181500,
+          "ns": 6,
+          "title": "File:Bemberg Fondation - Les bords du loing vers Moret - Alfred Sisley 1883.jpg",
+          "index": 12,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 36297974,
+              "width": 6903,
+              "height": 4693,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg/960px-Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 544,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg/1920px-Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg/960px-Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 544,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg/1920px-Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_-_Les_bords_du_loing_vers_Moret_-_Alfred_Sisley_1883.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=72181500",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bemberg Fondation - Les bords du loing vers Moret - Alfred Sisley 1883",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 16 June 2018",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:June 2018 in Toulouse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Les bords du loing vers Moret"
+            }
+          ]
+        },
+        {
+          "pageid": 73564977,
+          "ns": 6,
+          "title": "File:Bemberg Fondation Toulouse - L'omnibus (1895) - Pierre Bonnard 34.5x27.4 Inv.2007.jpg",
+          "index": 15,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 27916323,
+              "width": 4716,
+              "height": 5941,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg/960px-Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1008,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg/1920px-Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg/960px-Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1008,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg/1920px-Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bemberg_Fondation_Toulouse_-_L%27omnibus_%281895%29_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_L%27omnibus_(1895)_-_Pierre_Bonnard_34.5x27.4_Inv.2007.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=73564977",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bemberg Fondation Toulouse - L'omnibus (1895) - Pierre Bonnard 34.5x27.4 Inv.2007",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 16 June 2018",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1890s paintings in Haute-Garonne"
+            },
+            {
+              "ns": 14,
+              "title": "Category:June 2018 in Toulouse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:L'Omnibus Panthéon-Courcelles"
+            }
+          ]
+        },
+        {
+          "pageid": 73795299,
+          "ns": 6,
+          "title": "File:Bemberg Fondation Toulouse - La Chaîne des Maures - Henri-Edmond Cross (1906-1907) 65.1 x 81.3 Inv.2036.jpg",
+          "index": 9,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 45617069,
+              "width": 6369,
+              "height": 4876,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg/960px-Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 612,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg/1920px-Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg/960px-Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 612,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg/1920px-Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_%281906-1907%29_65.1_x_81.3_Inv.2036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_La_Cha%C3%AEne_des_Maures_-_Henri-Edmond_Cross_(1906-1907)_65.1_x_81.3_Inv.2036.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=73795299",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bemberg Fondation Toulouse - La Chaîne des Maures - Henri-Edmond Cross (1906-1907) 65.1 x 81.3 Inv.2036",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 13 October 2018",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:La Chaîne des Maures - Henri-Edmond Cross - Bemberg Fondation"
+            },
+            {
+              "ns": 14,
+              "title": "Category:October 2018 in Toulouse"
+            }
+          ]
+        },
+        {
+          "pageid": 74912262,
+          "ns": 6,
+          "title": "File:Petit Palais-Musée des Beaux-Arts de la Ville de Paris - Conversation à Arcachon - Pierre Bonnard 1926.jpg",
+          "index": 20,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 31221498,
+              "width": 5144,
+              "height": 5985,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg/960px-Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 931,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg/1920px-Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg/960px-Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 931,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg/1920px-Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petit_Palais-Mus%C3%A9e_des_Beaux-Arts_de_la_Ville_de_Paris_-_Conversation_%C3%A0_Arcachon_-_Pierre_Bonnard_1926.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74912262",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Petit Palais-Musée des Beaux-Arts de la Ville de Paris - Conversation à Arcachon - Pierre Bonnard 1926",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 13 October 2018",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Conversation à Arcachon"
+            },
+            {
+              "ns": 14,
+              "title": "Category:October 2018 in Toulouse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Valued images of Paris"
+            }
+          ]
+        },
+        {
+          "pageid": 80958149,
+          "ns": 6,
+          "title": "File:Bemberg Fondation Toulouse - Scène de rue 1894 - Huile sur panneau - Pierre Bonnard - inv.2014.jpg",
+          "index": 19,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 12113081,
+              "width": 4223,
+              "height": 4994,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg/960px-Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 946,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg/1920px-Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg/960px-Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 946,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg/1920px-Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Sc%C3%A8ne_de_rue_1894_-_Huile_sur_panneau_-_Pierre_Bonnard_-_inv.2014.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=80958149",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Bemberg Fondation Toulouse - Scène de rue 1894 - Huile sur panneau - Pierre Bonnard - inv.2014",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 5 April 2019",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1894 landscape paintings from France"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1894 paintings in Haute-Garonne"
+            },
+            {
+              "ns": 14,
+              "title": "Category:2019 photographs of Toulouse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:April 2019 in Toulouse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings by Pierre Bonnard in Bemberg Fondation"
+            }
+          ]
+        },
+        {
+          "pageid": 86800461,
+          "ns": 6,
+          "title": "File:Public punishment in the Santa Ana square by Johann Moritz Rugendas 02.jpg",
+          "index": 13,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 17745455,
+              "width": 5236,
+              "height": 3840,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg/960px-Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 587,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg/1920px-Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg/960px-Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 587,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg/1920px-Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Public_punishment_in_the_Santa_Ana_square_by_Johann_Moritz_Rugendas_02.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=86800461",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Public punishment in the Santa Ana square by Johann Moritz Rugendas 02",
+                  "source": "mediawiki-metadata"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johann_Moritz_Rugendas\" class=\"extiw\" title=\"w:en:Johann Moritz Rugendas\"><span title=\"German painter (1802–1858)\">Johann Moritz Rugendas</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "ImageDescription": {
+                  "value": "<i>Public punishment in Santa Ana Square, Brazil</i>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Zero, Public Domain Dedication",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Brazil in art by Johann Moritz Rugendas"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Flagellation"
+            },
+            {
+              "ns": 14,
+              "title": "Category:History of capoeira"
+            },
+            {
+              "ns": 14,
+              "title": "Category:History of slavery"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Public Punishment in the Santa Ana square"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Slavery in Brazil in art"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Slavery in Latin America"
+            },
+            {
+              "ns": 14,
+              "title": "Category:South America"
+            }
+          ]
+        },
+        {
+          "pageid": 92524420,
+          "ns": 6,
+          "title": "File:Iconsiam Skyscrapers.jpg",
+          "index": 16,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 2135630,
+              "width": 2516,
+              "height": 3354,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iconsiam_Skyscrapers.jpg/960px-Iconsiam_Skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1066,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iconsiam_Skyscrapers.jpg/1920px-Iconsiam_Skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iconsiam_Skyscrapers.jpg/960px-Iconsiam_Skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1066,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iconsiam_Skyscrapers.jpg/1920px-Iconsiam_Skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Iconsiam_Skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Iconsiam_Skyscrapers.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=92524420",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Iconsiam Skyscrapers",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Iconsiam",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2020-07-17 14:01:49",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<b><a href=\"//commons.wikimedia.org/wiki/User:Chainwit.\" title=\"User:Chainwit.\">Chainwit.</a></b>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Clouds and blue sky in Thailand"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Iconsiam"
+            },
+            {
+              "ns": 14,
+              "title": "Category:July 2020 Thailand photographs"
+            },
+            {
+              "ns": 14,
+              "title": "Category:July 2020 in Bangkok"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Skyscrapers in Bangkok"
+            }
+          ]
+        },
+        {
+          "pageid": 93982140,
+          "ns": 6,
+          "title": "File:81 - Rêverie - Peinture sur porcelaine - Jane Atché (dessin) Evalina Guenthoer (peinture) - Musée du Pays rabastinois.jpg",
+          "index": 2,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 16824598,
+              "width": 4757,
+              "height": 4667,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg/960px-81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 785,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg/1920px-81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg/960px-81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 785,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg/1920px-81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_%28dessin%29_Evalina_Guenthoer_%28peinture%29_-_Mus%C3%A9e_du_Pays_rabastinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:81_-_R%C3%AAverie_-_Peinture_sur_porcelaine_-_Jane_Atch%C3%A9_(dessin)_Evalina_Guenthoer_(peinture)_-_Mus%C3%A9e_du_Pays_rabastinois.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=93982140",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "81 - Rêverie - Peinture sur porcelaine - Jane Atché (dessin) Evalina Guenthoer (peinture) - Musée du Pays rabastinois",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 25 August 2020",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Art Nouveau paintings of women"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Art Nouveau plants in ceramics"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Art Nouveau women with flowers"
+            },
+            {
+              "ns": 14,
+              "title": "Category:August 2020 in Tarn"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Daisies in Art Nouveau"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Jane Atché"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Musée du Pays rabastinois - Paintings"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Portrait painting on porcelain"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Profile portraits of women, facing right"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Rêverie"
+            }
+          ]
+        },
+        {
+          "pageid": 94843487,
+          "ns": 6,
+          "title": "File:Fritz Quant Steipe Lithografie.jpg",
+          "index": 7,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 6101882,
+              "width": 2191,
+              "height": 3175,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fritz_Quant_Steipe_Lithografie.jpg/960px-Fritz_Quant_Steipe_Lithografie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1159,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fritz_Quant_Steipe_Lithografie.jpg/1920px-Fritz_Quant_Steipe_Lithografie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fritz_Quant_Steipe_Lithografie.jpg/960px-Fritz_Quant_Steipe_Lithografie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1159,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fritz_Quant_Steipe_Lithografie.jpg/1920px-Fritz_Quant_Steipe_Lithografie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fritz_Quant_Steipe_Lithografie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fritz_Quant_Steipe_Lithografie.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=94843487",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Fritz Quant Steipe Lithografie",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Lithography by <a href=\"https://en.wikipedia.org/wiki/Fritz_Quant\" class=\"extiw\" title=\"en:Fritz Quant\">Fritz Quant</a>: <a href=\"https://de.wikipedia.org/wiki/Steipe\" class=\"extiw\" title=\"de:Steipe\">\"Steipenbering\"</a> in <a href=\"//commons.wikimedia.org/wiki/Trier\" title=\"Trier\">Trier</a>, size: 255 mm x 175 mm, c. 1920.<br>\n<b>Literature:</b> Elisabeth Dühr (Hrsg.): Fritz Quant (1888–1933) – Ein Trierer Maler und Grafiker. Katalog und Werkverzeichnis zur Ausstellung vom 20. November 1994 bis 26. Februar 1995 im Städtischen Museum Simeonstift Trier. Texte: Christine Beier und Heinrich Nebgen, Trier 1994, no. 125.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "circa 1920<div style=\"display: none;\">date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a href=\"https://en.wikipedia.org/wiki/Private_collection\" class=\"extiw\" title=\"en:Private collection\">Private collection</a><div style=\"display: none;\">institution QS:P195,somevalue,P3831,Q768717</div>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Fritz_Quant\" class=\"extiw\" title=\"w:en:Fritz Quant\"><span title=\"German painter (1888–1933)\">Fritz Quant</span></a></bdi>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Fritz Quant"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Steipe"
+            }
+          ]
+        },
+        {
+          "pageid": 106033922,
+          "ns": 6,
+          "title": "File:(Albi) Chasseur à cheval - Toulouse-Lautrec - Musée Toulouse-Lautrec d'Albi.jpg",
+          "index": 1,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 15579762,
+              "width": 4776,
+              "height": 2782,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg/960px-%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 466,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg/1920px-%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg/960px-%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 466,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg/1920px-%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/%28Albi%29_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Albi)_Chasseur_%C3%A0_cheval_-_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec_d%27Albi.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=106033922",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Albi) Chasseur à cheval - Toulouse-Lautrec - Musée Toulouse-Lautrec d'Albi",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 21 May 2021",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Chasseur à cheval - Toulouse-Lautrec"
+            },
+            {
+              "ns": 14,
+              "title": "Category:May 2021 in Tarn"
+            }
+          ]
+        },
+        {
+          "pageid": 106394736,
+          "ns": 6,
+          "title": "File:(Albi) La leçon de chant - Toulouse-Lautrec - 1882 - MTL.88.jpg",
+          "index": 10,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 24448321,
+              "width": 3525,
+              "height": 5168,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg/960px-%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1173,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg/1920px-%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg/960px-%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1173,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg/1920px-%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%28Albi%29_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Albi)_La_le%C3%A7on_de_chant_-_Toulouse-Lautrec_-_1882_-_MTL.88.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=106394736",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Albi) La leçon de chant - Toulouse-Lautrec - 1882 - MTL.88",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 21 May 2021",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:La leçon de chant - Toulouse-Lautrec - 1882"
+            },
+            {
+              "ns": 14,
+              "title": "Category:May 2021 in Tarn"
+            }
+          ]
+        },
+        {
+          "pageid": 107528909,
+          "ns": 6,
+          "title": "File:(Albi) Femme rousse vue de dos 1891 Toulouse-Lautrec - MTL.140.jpg",
+          "index": 14,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 37838478,
+              "width": 4048,
+              "height": 5488,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg/960px-%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1085,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg/1920px-%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg/960px-%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1085,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg/1920px-%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%28Albi%29_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Albi)_Femme_rousse_vue_de_dos_1891_Toulouse-Lautrec_-_MTL.140.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=107528909",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Albi) Femme rousse vue de dos 1891 Toulouse-Lautrec - MTL.140",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 21 May 2021",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Femme rousse vue de dos 1891 Toulouse-Lautrec"
+            },
+            {
+              "ns": 14,
+              "title": "Category:May 2021 in Tarn"
+            }
+          ]
+        },
+        {
+          "pageid": 109799000,
+          "ns": 6,
+          "title": "File:(Albi) Au Cirque ; écuyère de haute école, le tandem 1899 - Toulouse-Lautrec.jpg",
+          "index": 3,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 24117363,
+              "width": 3785,
+              "height": 5445,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg/960px-%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1151,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg/1920px-%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg/960px-%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1151,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg/1920px-%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%28Albi%29_Au_Cirque_%3B_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole%2C_le_tandem_1899_-_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Albi)_Au_Cirque_;_%C3%A9cuy%C3%A8re_de_haute_%C3%A9cole,_le_tandem_1899_-_Toulouse-Lautrec.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=109799000",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Albi) Au Cirque ; écuyère de haute école, le tandem 1899 - Toulouse-Lautrec",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 4 August 2021",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:Au Cirque ; écuyère de haute école, le tandem - Toulouse-Lautrec, 1899"
+            },
+            {
+              "ns": 14,
+              "title": "Category:May 2021 in Tarn"
+            }
+          ]
+        },
+        {
+          "pageid": 118371325,
+          "ns": 6,
+          "title": "File:(Agen) Caprice - Francisco de Goya 1818-1819 - Musée des Beaux-Arts d'Agen.jpg",
+          "index": 5,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 20075916,
+              "width": 6164,
+              "height": 4942,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg/960px-%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 641,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg/1920px-%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg/960px-%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 641,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg/1920px-%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%28Agen%29_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Agen)_Caprice_-_Francisco_de_Goya_1818-1819_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=118371325",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Agen) Caprice - Francisco de Goya 1818-1819 - Musée des Beaux-Arts d'Agen",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 7 May 2022",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:May 2022 in Agen"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings by Francisco de Goya in the Musée des Beaux-Arts d'Agen"
+            }
+          ]
+        },
+        {
+          "pageid": 124749185,
+          "ns": 6,
+          "title": "File:(Albi) Le Jockey - 1899 - Henri de Toulouse-Lautrec - Musée Toulouse-Lautrec.jpg",
+          "index": 4,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 34222219,
+              "width": 5128,
+              "height": 7338,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg/960px-%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1145,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg/1920px-%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg/960px-%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1145,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg/1920px-%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/%28Albi%29_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Albi)_Le_Jockey_-_1899_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=124749185",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Albi) Le Jockey - 1899 - Henri de Toulouse-Lautrec - Musée Toulouse-Lautrec",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 15 August 2022",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:2022 photographs of Tarn"
+            },
+            {
+              "ns": 14,
+              "title": "Category:August 2022 in Albi"
+            },
+            {
+              "ns": 14,
+              "title": "Category:The Jockey (Toulouse-Lautrec, 1899)"
+            }
+          ]
+        },
+        {
+          "pageid": 125823676,
+          "ns": 6,
+          "title": "File:(Narbonne) Rue dans la casbah d'Alger - Eugène Isabey - Musée des Beaux-Arts de Narbonne.jpg",
+          "index": 8,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 31898550,
+              "width": 4255,
+              "height": 5483,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg/960px-%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1031,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg/1920px-%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg/960px-%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1031,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg/1920px-%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%28Narbonne%29_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:(Narbonne)_Rue_dans_la_casbah_d%27Alger_-_Eug%C3%A8ne_Isabey_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=125823676",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "(Narbonne) Rue dans la casbah d'Alger - Eugène Isabey - Musée des Beaux-Arts de Narbonne",
+                  "source": "mediawiki-metadata"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 4 August 2022",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Public domain",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "false",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:August 2022 in Narbonne"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Rue dans la casbah d'Alger by Eugène Isabey"
+            }
+          ]
+        },
+        {
+          "pageid": 199489824,
+          "ns": 6,
+          "title": "File:Portrait de Madame Cross par Henri-Edmond Cross.jpg",
+          "index": 11,
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "size": 11138251,
+              "width": 3556,
+              "height": 4525,
+              "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg/960px-Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "thumbwidth": 800,
+              "thumbheight": 1018,
+              "responsiveUrls": {
+                "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg/1920px-Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              },
+              "thumbattribs": {
+                "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg/960px-Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "decoding": "async",
+                "loading": "lazy",
+                "width": 800,
+                "height": 1018,
+                "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg/1920px-Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+              },
+              "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Madame_Cross_par_Henri-Edmond_Cross.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=199489824",
+              "extmetadata": {
+                "ObjectName": {
+                  "value": "Portrait de Madame Cross par Henri-Edmond Cross",
+                  "source": "mediawiki-metadata"
+                },
+                "ImageDescription": {
+                  "value": "Portrait de Madame Cross par Henri-Edmond Cross, Musée de la Chartreuse de Douai",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "6 September 2026 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:JackyM59\" title=\"User:JackyM59\">JackyM59</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                }
+              },
+              "mime": "image/jpeg"
+            }
+          ],
+          "categories": [
+            {
+              "ns": 14,
+              "title": "Category:1900s paintings in Nord"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1901 paintings in France"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1901 portrait paintings from France"
+            },
+            {
+              "ns": 14,
+              "title": "Category:1901 portrait paintings of women"
+            },
+            {
+              "ns": 14,
+              "title": "Category:20th-century portrait paintings of females with purple dresses"
+            },
+            {
+              "ns": 14,
+              "title": "Category:French paintings in Musée de la Chartreuse (Douai)"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings by Henri-Edmond Cross"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Paintings by Henri-Edmond Cross in the musée de la Chartreuse"
+            },
+            {
+              "ns": 14,
+              "title": "Category:Portrait paintings in the musée de la Chartreuse"
+            }
+          ]
+        }
+      ]
+    },
+    "limits": {
+      "categories": 500
+    }
+  }
+}

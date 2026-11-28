@@ -1,0 +1,46 @@
+{
+  "name": "rabbit-hole",
+  "version": "0.1.0",
+  "description": "An endless discovery feed for the interesting corners of the internet",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "start": "tsx src/server/main.ts",
+    "migrate": "tsx src/cli/migrate.ts",
+    "ingest": "tsx src/cli/ingest.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run format:check && npm test",
+    "dev:api": "tsx watch src/server/main.ts",
+    "build": "vite build",
+    "test:e2e": "vite build && playwright test",
+    "check:links": "node --import tsx src/cli/check-links.ts"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@hono/node-server": "^2.1.6",
+    "better-sqlite3": "^13.0.3",
+    "fast-xml-parser": "^5.12.0",
+    "hono": "^4.13.17",
+    "preact": "^11.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.0",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.6",
+    "prettier": "^3.9.10",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
